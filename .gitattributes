@@ -1,0 +1,11 @@
+*.ts text eol=lf
+*.tsx text eol=lf
+*.mjs text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.py text eol=lf
+*.woff2 binary
+*.png binary
+*.txt text eol=lf
+Galpi.html linguist-generated=true
+galpi.mjs linguist-generated=true

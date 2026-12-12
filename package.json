@@ -1,0 +1,34 @@
+{
+  "name": "galpi-learn-git",
+  "version": "1.0.0",
+  "private": true,
+  "description": "브라우저로 Git 파일과 커밋의 관계를 실습하는 갈피",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && node tools/build.mjs",
+    "check": "tsc --noEmit && node tools/build.mjs --check",
+    "test": "npm run check && node --test work/tests/*.test.mjs",
+    "browser": "node tests/browser.mjs",
+    "package": "npm test && node tools/package.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@noble/hashes": "2.5.0",
+    "node-diff3": "4.0.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.0",
+    "typescript": "7.0.2"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,12 +1,10 @@
-import sys
-
 def print_message():
-    message = "world"
-    print("hello {}".format(message))
+    print("hello world")
+
 
 def print_git():
-    message = "from the hell"
-    sys.print("git {}.format(message))
+    print("hello git")
 
-if __name == "__main__":
+
+if __name__ == "__main__":
     print_message()
